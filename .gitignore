@@ -1,0 +1,42 @@
+# ---- APK 及安卓构建产物（严禁提交） ----
+*.apk
+*.aab
+*.apks
+*.ap_
+*.dex
+*.odex
+
+# ---- Android 构建目录 ----
+build/
+*/build/
+**/build/
+.gradle/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+
+# ---- 通用构建输出 ----
+dist/
+out/
+outputs/
+release/
+*.zip
+*.jar
+*.aar
+
+# ---- 签名与密钥（严禁提交） ----
+*.jks
+*.keystore
+*.p12
+*.pfx
+signing.properties
+
+# ---- 系统与编辑器 ----
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.iml
+*.swp
+*~
