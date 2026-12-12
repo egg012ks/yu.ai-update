@@ -1,7 +1,7 @@
 {
   "versionName": "2.0.0",
   "versionCode": 4,
-  "apkUrl": "https://egg012ks.github.io/yu.ai-update/yu.ai-arm64-release.apk",
+  "apkUrl": "https://github.com/egg01266/yu.ai/releases/latest/download/yu.ai-2.0.0-all-arch.apk",
   "forceUpdate": false,
   "updateLog": [
     "— 概览 —",
